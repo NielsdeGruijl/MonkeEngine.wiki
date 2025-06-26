@@ -17,8 +17,6 @@ This gives the overall algorithm a worst case complexity of O(n log n + m) and a
 # The tests
 I will be running two tests in which I compare the performance of the naive approach, the one-dimensional and two-dimensional sweep and prune.
 
-
-
 ### The scenario
 The tests will be run in a scene filled with objects placed in a grid of 10 rows and an increasing amount of columns: 10, 15, 20, 25, 30, 40, 50.\
 The objects will move along the x-axis and their direction will be inversed with each column, creating a pattern of oscillating objects colliding with each other.\
@@ -47,16 +45,22 @@ An interesting observation is how the performance of the two-dimensional sweep a
 
 The second graph tells a different story, following a trend of exponential decay. The performance decreases at a slower rate the more objects are loaded, the opposite of the first graph.\
 
-In both graphs it is clear that the naive approach cannot sustain anything but the smallest amount of objects.
+In both graphs it is clear that the naive approach cannot sustain any more than 100 objects.
 
 ## Test 2
 ![Picture6](https://github.com/user-attachments/assets/e4de530c-ab80-4fc2-8935-afe6345bbf9c)
 ![Picture7](https://github.com/user-attachments/assets/a0388377-502c-4762-8f8b-4e073c69c9aa)
 
 ### Analysis
-In these charts we see that the distance culling has made a large impact on the performance. The impact really starts to show from 200 objects and up for both the sweep and prune algorithms while it clearly improves performance on all accounts for the naive approach.\
+In these charts we see that the distance culling has made a large impact on the performance. From 200 objects and up the performance of both the sweep and prune algorithms greatly improved and the performance of the naive approach improved for all object counts.\
 This time the two-dimensional sweep and prune algorithm has the best performance with one-dimensional sweep and prune coming second.
 
+# Conclusion
+Looking at these test results one thing becomes immediately clear: distance culling provides the biggest performance increase. On their own every algorithm failed under high object counts, but with distance culling even the naive approach maintained a usable performance up to 500 objects.
+
+In the first test two-dimensional sweep and prune struggled more with object counts over 200 than one-dimensional sweep and prune despite having better performance at lower object counts. The results of the second test lead me to believe this has to do with the larger overhead of sweeping both axes even if there are no overlapping objects. Even though this could be improved in a future version by implementing an early exit if the first axis sweep does not return any overlapping objects, it is simply too many tests to be running at high object counts. Knowing this, the two-dimensional sweep and prune algorithm is best implemented alongside a method of distance culling for the best results.
+
+In conclusion, for a larger project like this engine two-dimensional sweep and prune in combination with distance culling is the most performant solution. It is, however, a lot of work to implement. So for smaller projects with smaller object counts a simple naive solution in combination with distance culling would in most cases be sufficient.
 
 # Sources
 [1] [https://leanrada.com/notes/sweep-and-prune/](https://leanrada.com/notes/sweep-and-prune/)\
