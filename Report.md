@@ -37,6 +37,7 @@ These tests were run on my home desktop:
 - RAM: 32GB DDR4 @ 3200MHz
 
 # Results
+![AVGFPSTest1](https://github.com/user-attachments/assets/c2fac48e-a82b-4ab5-8e4b-d6cead2ae123)
 ![1LowTest1](https://github.com/user-attachments/assets/f097b272-2cf0-413b-a9fb-98d76b95bd2f)
 
 
