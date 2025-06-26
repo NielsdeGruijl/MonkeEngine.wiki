@@ -9,9 +9,9 @@ Implement 1D and 2D sweep and prune in my C++ physics engine and compare FPS bet
 # The tests
 I will be running two tests in which I compare the performance of the naive approach, the one-dimensional SAP and two-dimensional SAP.
 ### The scenario
-The tests will be run in a scene filled with objects placed in a grid of 10 rows and an increasing amount of columns: 10, 15, 20, 25, 30, 40, 50. \n
-The objects will move along the x-axis and their direction will be inversed with each column, creating a pattern of oscillating objects colliding with each other. \n
-The tests are measured for 1000 FixedUpdate steps, with FixedUpdate running at 50fps.\n
+The tests will be run in a scene filled with objects placed in a grid of 10 rows and an increasing amount of columns: 10, 15, 20, 25, 30, 40, 50.\
+The objects will move along the x-axis and their direction will be inversed with each column, creating a pattern of oscillating objects colliding with each other.\
+The tests are measured for 1000 FixedUpdate steps, with FixedUpdate running at 50fps.\
 
 ### Test 1
 Each algorithm will run every iteration of the scenario three times, saving the frame duration every frame. At the end of the test the frame durations will be averaged and an average fps will be derived from that value. The 1% low and 0.1% low (fps) will also be calculated by taking the 1% and 0.1% of longest frames respectively and taking the average of those values.
