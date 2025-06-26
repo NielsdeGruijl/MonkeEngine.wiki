@@ -37,7 +37,7 @@ These tests were run on my home desktop:
 - RAM: 32GB DDR4 @ 3200MHz
 
 # Results
-<picture> <img src="1LowTest1.png"></picture>
+![a](Wiki/1LowTest1.png)
 
 
 # Sources
