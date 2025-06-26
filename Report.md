@@ -1,7 +1,7 @@
 # Introduction
-The most important system in any game engine is arguably collision detection, it is nearly impossible to create a game without collision playing a huge role. If handled poorly, collision detection can also be the main draw of performance with the most naïve implementation running at O(n<sup>2</sup>) complexity.
+The most important system in any game engine is arguably collision detection, it is nearly impossible to create a game without collision playing a huge role. If handled poorly, collision detection can also be the main draw of performance with the most naïve implementation running at O(n<sup>2</sup>) complexity. Because of this I wanted to make sure that the system I implement in my engine would be able to handle many colliders at once without giving up much performance. 
 
-Because of this I wanted to make sure that the system I implement in my engine would be able to handle many colliders at once without giving up much performance. Having read a blog post about the Sweep and Prune(SAP) algorithm<sup>[1]</sup> earlier this year had already peaked my interest, and learning that Unity uses that same algorithm convinced me to try it out. Because Unity uses an implementation of spatial partitioning in addition to their SAP I was curious to test the difference in performance of the algorithms with and without distance culling.
+Having read a blog post about the Sweep and Prune(SAP) algorithm<sup>[1]</sup> earlier this year had already peaked my interest, and learning that Unity uses that same algorithm convinced me to try it out. Because Unity uses an implementation of spatial partitioning in addition to their SAP I was curious to test the difference in performance of the algorithms with and without distance culling.
 
 ### Evaluation Proposal
 Implement 1D and 2D sweep and prune in my C++ physics engine and compare FPS between the two versions and the currently implemented naïve approach.
