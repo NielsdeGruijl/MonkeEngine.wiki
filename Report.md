@@ -37,10 +37,11 @@ These tests were run on my home desktop:
 - RAM: 32GB DDR4 @ 3200MHz
 
 # Results
-![a](/Wiki/1LowTest1.png)
+![1LowTest1](https://github.com/user-attachments/assets/f097b272-2cf0-413b-a9fb-98d76b95bd2f)
 
 
 # Sources
 [1] [https://leanrada.com/notes/sweep-and-prune/](https://leanrada.com/notes/sweep-and-prune/)\
 [2] Meijer, B. E. (2018). Sweep-Tiling for Continuous Broad Phase Collision Detection in 2D. \
     In [https://fse.studenttheses.ub.rug.nl](https://fse.studenttheses.ub.rug.nl). [https://fse.studenttheses.ub.rug.nl/14295/](https://fse.studenttheses.ub.rug.nl/14295/)
+
