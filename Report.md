@@ -54,7 +54,8 @@ In both graphs it is clear that the naive approach cannot sustain anything but t
 ![Picture7](https://github.com/user-attachments/assets/a0388377-502c-4762-8f8b-4e073c69c9aa)
 
 ### Analysis
-
+In these charts we see that the distance culling has made a large impact on the performance. The impact really starts to show from 200 objects and up for both the sweep and prune algorithms while it clearly improves performance on all accounts for the naive approach.\
+This time the two-dimensional sweep and prune algorithm has the best performance with one-dimensional sweep and prune coming second.
 
 
 # Sources
