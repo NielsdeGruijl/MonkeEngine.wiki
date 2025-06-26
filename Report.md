@@ -48,8 +48,8 @@ The second graph tells a different story, following a trend of exponential decay
 In both graphs it is clear that the naive approach cannot sustain any more than 100 objects.
 
 ## Test 2
-![Picture14](https://github.com/user-attachments/assets/e787756b-7bb1-471b-a645-5d8794de1f62)
 ![Picture15](https://github.com/user-attachments/assets/193147a5-a98b-4175-809a-029c9816eace)
+![Picture14](https://github.com/user-attachments/assets/e787756b-7bb1-471b-a645-5d8794de1f62)
 
 ### Analysis
 In these charts we see that the distance culling has made a large impact on the performance. From 200 objects and up the performance of both the sweep and prune algorithms greatly improved and the performance of the naive approach improved for all object counts.\
