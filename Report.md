@@ -36,8 +36,8 @@ These tests were run on my home desktop:
 
 # Results
 ## Test 1
-![Picture9](https://github.com/user-attachments/assets/94b0721f-d33f-41d6-92de-8d5a2d04f443)
-![Picture10](https://github.com/user-attachments/assets/92160a22-c680-4fc6-b6c3-2b4d7635578e)
+![Picture9](https://github.com/user-attachments/assets/89e41f06-3df7-4fa6-9de4-0211f32abf20)
+![Picture10](https://github.com/user-attachments/assets/0b1cc46f-d0e6-4224-a0e9-3cccb997e3b0)
 
 ### Analysis
 The first graph shows a trend of logarithmic decay, this tells us that the more objects are loaded the faster the rate at which performance drops.\
