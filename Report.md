@@ -43,4 +43,4 @@ These tests were run on my home desktop:
 # Sources
 [1] [https://leanrada.com/notes/sweep-and-prune/](https://leanrada.com/notes/sweep-and-prune/)\
 [2] Meijer, B. E. (2018). Sweep-Tiling for Continuous Broad Phase Collision Detection in 2D. \
-In [https://fse.studenttheses.ub.rug.nl](https://fse.studenttheses.ub.rug.nl). [https://fse.studenttheses.ub.rug.nl/14295/](https://fse.studenttheses.ub.rug.nl/14295/)
+    In [https://fse.studenttheses.ub.rug.nl](https://fse.studenttheses.ub.rug.nl). [https://fse.studenttheses.ub.rug.nl/14295/](https://fse.studenttheses.ub.rug.nl/14295/)
