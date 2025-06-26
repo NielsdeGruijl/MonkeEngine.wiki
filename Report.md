@@ -38,7 +38,7 @@ These tests were run on my home desktop:
 
 # Results
 ![AVGFPSTest1](https://github.com/user-attachments/assets/c2fac48e-a82b-4ab5-8e4b-d6cead2ae123)
-![1LowTest1](https://github.com/user-attachments/assets/f097b272-2cf0-413b-a9fb-98d76b95bd2f)
+![Picture5](https://github.com/user-attachments/assets/5788b08d-f547-4215-9b7a-fdd752f0d1f8)
 ![Picture6](https://github.com/user-attachments/assets/e4de530c-ab80-4fc2-8935-afe6345bbf9c)
 ![Picture7](https://github.com/user-attachments/assets/a0388377-502c-4762-8f8b-4e073c69c9aa)
 
