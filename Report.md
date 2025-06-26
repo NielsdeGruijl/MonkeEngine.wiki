@@ -38,8 +38,13 @@ These tests were run on my home desktop:
 
 # Results
 ## Test 1
-![AVGFPSTest1](https://github.com/user-attachments/assets/c2fac48e-a82b-4ab5-8e4b-d6cead2ae123)
-![Picture5](https://github.com/user-attachments/assets/5788b08d-f547-4215-9b7a-fdd752f0d1f8)
+![Picture9](https://github.com/user-attachments/assets/94b0721f-d33f-41d6-92de-8d5a2d04f443)
+![Picture10](https://github.com/user-attachments/assets/bc650a97-0b44-4799-a50b-0c1ed4191ed3)
+
+### Analysis
+The first graph shows a trendline of logarithmic decay, this tells us that the more objects are loaded the faster the performance drops.\
+An interesting observation is how the performance of the two-dimensional sweep and prune drops faster and more drastically than the one-dimensional sweep and prune despite starting off with better performance.
+The second graph tells a different story, with a trendline of exponential decay. The performance decreases slower the more objects are loaded, the opposite of the first graph.
 
 ## Test 2
 ![Picture6](https://github.com/user-attachments/assets/e4de530c-ab80-4fc2-8935-afe6345bbf9c)
