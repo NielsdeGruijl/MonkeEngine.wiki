@@ -42,13 +42,15 @@ These tests were run on my home desktop:
 ![Picture10](https://github.com/user-attachments/assets/92160a22-c680-4fc6-b6c3-2b4d7635578e)
 
 ### Analysis
-The first graph shows a trendline of logarithmic decay, this tells us that the more objects are loaded the faster the performance drops.\
-An interesting observation is how the performance of the two-dimensional sweep and prune drops faster and more drastically than the one-dimensional sweep and prune despite starting off with better performance.
-The second graph tells a different story, with a trendline of exponential decay. The performance decreases slower the more objects are loaded, the opposite of the first graph.
+The first graph shows a trendline of logarithmic decay, this tells us that the more objects are loaded the faster the rate at which performance drops.\
+An interesting observation is how the performance of the two-dimensional sweep and prune drops faster and more drastically than the one-dimensional sweep and prune despite starting off with better performance.\
+The second graph tells a different story, with a trendline of exponential decay. The performance decreases at a slower rate the more objects are loaded, the opposite of the first graph.\
+In both graphs it is clear that the naive approach cannot sustain anything but the smallest amount of objects.
 
 ## Test 2
 ![Picture6](https://github.com/user-attachments/assets/e4de530c-ab80-4fc2-8935-afe6345bbf9c)
 ![Picture7](https://github.com/user-attachments/assets/a0388377-502c-4762-8f8b-4e073c69c9aa)
+
 ### Analysis
 
 
