@@ -8,7 +8,8 @@ Implement 1D and 2D sweep and prune in my C++ physics engine and compare FPS bet
 
 # The algorithm
 Sweep and prune is a broad phase collision detection algorithm that uses the separating axis theorem. This theorem states that two objects cannot be colliding if there is an axis on which they are not overlapping. To determine this, sweep and prune projects all objects on an axis and takes the minimum bounds of each object along that axis (in case of x-axis, left and right bounds). It then sorts these bounds from low to high and goes through the list in that order. Every time it encounters a minimum boundary it adds that object to a list of touching objects and marks it as overlapping with any other objects already in that list. Every time it encounters a maximum boundary it removes that object from the list. Once it's finished it passes all overlapping pairs to the narrow phase.\
-This algorithm can also be applied to multiple axes, in which case it compares the overlapping pairs from each axis before passing them on to the narrow phase.\
+This algorithm can also be applied to multiple axes, in which case it compares the overlapping pairs from each axis before passing them on to the narrow phase.
+
 ### Complexity
 The sorting is being done using std::sort which guarantees a worst case complexity of O(n log n) and has a best case complexity of O(n) if the list is already sorted correctly. Going through the list of bounds has a complexity of O(n + m), n for the bounds and m for the inner loop of overlaps.\
 This gives the overall algorithm a worst case complexity of O(n log n + m) and a best case of O(n + m).
