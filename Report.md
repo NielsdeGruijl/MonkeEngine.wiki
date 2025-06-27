@@ -63,7 +63,7 @@ In the first test two-dimensional sweep and prune struggled more with object cou
 In conclusion, for a larger project like this engine two-dimensional sweep and prune in combination with distance culling is the most performant solution. It is, however, a lot of work to implement. So for smaller projects with smaller object counts a simple naive solution in combination with distance culling would in most cases be sufficient.
 
 # Sources
-[1] [https://leanrada.com/notes/sweep-and-prune/](https://leanrada.com/notes/sweep-and-prune/)\
+[1] Sort, sweep and prune: Collision detection algorithms. (2023, August 5). [https://leanrada.com/notes/sweep-and-prune/](https://leanrada.com/notes/sweep-and-prune/)\
 [2] Meijer, B. E. (2018). Sweep-Tiling for Continuous Broad Phase Collision Detection in 2D. \
     In [https://fse.studenttheses.ub.rug.nl](https://fse.studenttheses.ub.rug.nl). [https://fse.studenttheses.ub.rug.nl/14295/](https://fse.studenttheses.ub.rug.nl/14295/)
 
