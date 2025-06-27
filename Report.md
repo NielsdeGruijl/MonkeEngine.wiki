@@ -1,10 +1,10 @@
 # Introduction
 The most important system in any game engine is arguably collision detection, it is nearly impossible to create a game without collision playing a huge role. If handled poorly, collision detection can also be the main draw of performance with the most naïve implementation running at O(n<sup>2</sup>) complexity. Because of this I wanted to make sure that the system I implement in my engine would be able to handle many colliders at once without giving up much performance. 
 
-Having read a blog post about the Sweep and Prune algorithm<sup>[1]</sup> earlier this year had already peaked my interest, and learning that Unity uses that same algorithm convinced me to try it out. Because Unity uses an implementation of spatial partitioning in addition to their SAP I was curious to test the difference in performance of the algorithms with and without distance culling.
+Having read a blog post about the Sweep and Prune (SAP) algorithm<sup>[1]</sup> earlier this year had already peaked my interest, and learning that Unity uses that same algorithm convinced me to try it out. Because Unity uses an implementation of spatial partitioning in addition to their SAP I was curious to test the difference in performance of the algorithms with and without distance culling.
 
 ### Evaluation Proposal
-Implement 1D and 2D sweep and prune in my C++ physics engine and compare FPS between the two versions and the currently implemented naïve approach.
+Implement one-dimensional and two-dimensional sweep and prune in my C++ physics engine and compare FPS between the two versions and the currently implemented naïve approach.
 
 # The algorithm
 Sweep and prune is a broad phase collision detection algorithm that uses the separating axis theorem<sup>[2]</sup>. This theorem states that two objects cannot be colliding if there is an axis on which they are not overlapping. To determine this, sweep and prune projects all objects on an axis and takes the minimum bounds of each object along that axis (in case of x-axis, left and right bounds). It then sorts these bounds from low to high and goes through the list in that order. Every time it encounters a minimum boundary it adds that object to a list of touching objects and marks it as overlapping with any other objects already in that list. Every time it encounters a maximum boundary it removes that object from the list. Once it's finished it passes all overlapping pairs to the narrow phase.\
@@ -41,11 +41,11 @@ These tests were run on my home desktop:
 
 ### Analysis
 The first graph shows a trend of logarithmic decay, this tells us that the more objects are loaded the faster the rate at which performance drops.\
-An interesting observation is how the performance of the two-dimensional sweep and prune drops faster and more drastically than the one-dimensional sweep and prune despite starting off with better performance.\
+An interesting observation is how the performance of the two-dimensional sweep and prune drops faster and more drastically than the one-dimensional sweep and prune despite starting off with better performance.
 
-The second graph tells a different story, following a trend of exponential decay. The performance decreases at a slower rate the more objects are loaded, the opposite of the first graph.\
+The second graph tells a different story, following a trend of exponential decay. The performance decreases at a slower rate the more objects are loaded, the opposite of the first graph.
 
-In both graphs it is clear that the naive approach cannot sustain any more than 100 objects.
+In both graphs it is clear that the naive approach cannot sustain any more than 150 objects.
 
 ## Test 2
 ![Picture15](https://github.com/user-attachments/assets/5a243d67-02e5-4350-a72e-024b37f929b4)
