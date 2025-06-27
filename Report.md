@@ -1,13 +1,13 @@
 # Introduction
 The most important system in any game engine is arguably collision detection, it is nearly impossible to create a game without collision playing a huge role. If handled poorly, collision detection can also be the main draw of performance with the most naïve implementation running at O(n<sup>2</sup>) complexity. Because of this I wanted to make sure that the system I implement in my engine would be able to handle many colliders at once without giving up much performance. 
 
-Having read a blog post about the Sweep and Prune (SAP) algorithm<sup>[1]</sup> earlier this year had already peaked my interest, and learning that Unity uses that same algorithm convinced me to try it out. Because Unity uses an implementation of spatial partitioning in addition to their SAP I was curious to test the difference in performance of the algorithms with and without distance culling.
+Having read a blog post about the Sweep and Prune (SAP) algorithm<sup>[1]</sup> earlier this year had already peaked my interest, and learning that Unity uses that same algorithm<sup>[2]</sup> convinced me to try it out. Because Unity uses an implementation of spatial partitioning in addition to their SAP I was curious to test the difference in performance of the algorithms with and without distance culling.
 
 ### Evaluation Proposal
 Implement one-dimensional and two-dimensional sweep and prune in my C++ physics engine and compare FPS between the two versions and the currently implemented naïve approach.
 
 # The algorithm
-Sweep and prune is a broad phase collision detection algorithm that uses the separating axis theorem<sup>[2]</sup>. This theorem states that two objects cannot be colliding if there is an axis on which they are not overlapping. To determine this, sweep and prune projects all objects on an axis and takes the minimum bounds of each object along that axis (in case of x-axis, left and right bounds). It then sorts these bounds from low to high and goes through the list in that order. Every time it encounters a minimum boundary it adds that object to a list of touching objects and marks it as overlapping with any other objects already in that list. Every time it encounters a maximum boundary it removes that object from the list. Once it's finished it passes all overlapping pairs to the narrow phase.\
+Sweep and prune is a broad phase collision detection algorithm that uses the separating axis theorem<sup>[3]</sup>. This theorem states that two objects cannot be colliding if there is an axis on which they are not overlapping. To determine this, sweep and prune projects all objects on an axis and takes the minimum bounds of each object along that axis (in case of x-axis, left and right bounds). It then sorts these bounds from low to high and goes through the list in that order. Every time it encounters a minimum boundary it adds that object to a list of touching objects and marks it as overlapping with any other objects already in that list. Every time it encounters a maximum boundary it removes that object from the list. Once it's finished it passes all overlapping pairs to the narrow phase.\
 This algorithm can also be applied to multiple axes, in which case it compares the overlapping pairs from each axis before passing them on to the narrow phase.
 
 ### Complexity
@@ -64,6 +64,7 @@ In conclusion, for a larger project like this engine two-dimensional sweep and p
 
 # Sources
 [1] Sort, sweep and prune: Collision detection algorithms. (2023, August 5). [https://leanrada.com/notes/sweep-and-prune/](https://leanrada.com/notes/sweep-and-prune/)\
-[2] Meijer, B. E. (2018). Sweep-Tiling for Continuous Broad Phase Collision Detection in 2D. \
+[2] Technologies, U. (n.d.). Physics - Unity Manual. [https://docs.unity3d.com/ru/2019.4/Manual/class-PhysicsManager.html](https://docs.unity3d.com/ru/2019.4/Manual/class-PhysicsManager.html)
+[3] Meijer, B. E. (2018). Sweep-Tiling for Continuous Broad Phase Collision Detection in 2D. \
     In [https://fse.studenttheses.ub.rug.nl](https://fse.studenttheses.ub.rug.nl). [https://fse.studenttheses.ub.rug.nl/14295/](https://fse.studenttheses.ub.rug.nl/14295/)
 
