@@ -64,7 +64,7 @@ In conclusion, for a larger project like this engine two-dimensional sweep and p
 
 # Sources
 [1] Sort, sweep and prune: Collision detection algorithms. (2023, August 5). [https://leanrada.com/notes/sweep-and-prune/](https://leanrada.com/notes/sweep-and-prune/)\
-[2] Technologies, U. (n.d.). Physics - Unity Manual. [https://docs.unity3d.com/ru/2019.4/Manual/class-PhysicsManager.html](https://docs.unity3d.com/ru/2019.4/Manual/class-PhysicsManager.html)
+[2] Technologies, U. (n.d.). Physics - Unity Manual. [https://docs.unity3d.com/ru/2019.4/Manual/class-PhysicsManager.html](https://docs.unity3d.com/ru/2019.4/Manual/class-PhysicsManager.html)\
 [3] Meijer, B. E. (2018). Sweep-Tiling for Continuous Broad Phase Collision Detection in 2D. \
-    In [https://fse.studenttheses.ub.rug.nl](https://fse.studenttheses.ub.rug.nl). [https://fse.studenttheses.ub.rug.nl/14295/](https://fse.studenttheses.ub.rug.nl/14295/)
+In [https://fse.studenttheses.ub.rug.nl](https://fse.studenttheses.ub.rug.nl). [https://fse.studenttheses.ub.rug.nl/14295/](https://fse.studenttheses.ub.rug.nl/14295/)
 
